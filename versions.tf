@@ -16,7 +16,7 @@ terraform {
     }
     wireguard = {
       source  = "OJFord/wireguard"
-      version = "~> 0.4.1"
+      version = "~> 0.5.0"
     }
     local = {
       source  = "hashicorp/local"
